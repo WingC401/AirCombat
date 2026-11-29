@@ -1,0 +1,27 @@
+# ─── ビルド成果物
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+*.pdb
+*.ilk
+*.exp
+*.log
+*.tlog
+*.idb
+
+# ─── Visual Studio のユーザー設定・キャッシュ
+.vs/
+*.user
+*.suo
+*.aps
+*.VC.db
+*.VC.opendb
+
+# ─── Maya のキャッシュ
+.mayaSwatches/
+
+# ─── 3D モデル (配布元のライセンスに合わせて、リポジトリには含めない。入手方法は README を参照)
+Asset/Model/Character/Player/Player.fbx
+Asset/Model/Character/Enemy/Shooter.fbx
+Asset/Model/Field/skybox.fbx

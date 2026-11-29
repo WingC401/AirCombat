@@ -1,0 +1,28 @@
+// ============================================================
+// unlitTexturePS.hlsl
+// Unlit textured pixel shader.
+// Outputs texture color * vertex color without lighting (pixels with almost zero alpha are discarded).
+// Author: Chan WingChung
+// ============================================================
+#include "common.hlsl"
+
+
+Texture2D		g_Texture : register(t0);
+SamplerState	g_SamplerState : register(s0);
+
+
+void main(in PS_IN In, out float4 outDiffuse : SV_Target)
+{
+
+    if (Material.TextureEnable)
+    {
+        outDiffuse = g_Texture.Sample(g_SamplerState, In.TexCoord);
+        outDiffuse *= In.Diffuse;
+    }
+    else
+    {
+        outDiffuse = In.Diffuse;
+    }
+
+    clip(outDiffuse.a - 0.01f);
+}

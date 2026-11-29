@@ -1,0 +1,451 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{1d1b4299-f925-4d4e-9c33-d4a731cbd993}</ProjectGuid>
+    <RootNamespace>Project1</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>false</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalIncludeDirectories>SourceCode;SourceCode\External</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalIncludeDirectories>SourceCode;SourceCode\External</AdditionalIncludeDirectories>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>false</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalIncludeDirectories>SourceCode;SourceCode\External</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalIncludeDirectories>SourceCode;SourceCode\External</AdditionalIncludeDirectories>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="SourceCode\Game\Player\LockOnSystem.cpp" />
+    <ClCompile Include="SourceCode\Game\Weapon\WeaponSystem.cpp" />
+    <ClCompile Include="SourceCode\Framework\UI\UIObject.cpp" />
+    <ClCompile Include="SourceCode\Game\Effect\FlareTrail.cpp" />
+    <ClCompile Include="SourceCode\Game\Effect\Explosion.cpp" />
+    <ClCompile Include="SourceCode\Game\Effect\Smoke.cpp" />
+    <ClCompile Include="SourceCode\Framework\Graphics\BillBoard.cpp" />
+    <ClCompile Include="SourceCode\Framework\Manager\EffectManager.cpp" />
+    <ClCompile Include="SourceCode\Game\Aircraft\Aircraft.cpp" />
+    <ClCompile Include="SourceCode\Framework\Manager\GameObjectManager.cpp" />
+    <ClCompile Include="SourceCode\Framework\Collision\Collider.cpp" />
+    <ClCompile Include="SourceCode\Framework\CoreClass\StateMachine.cpp" />
+    <ClCompile Include="SourceCode\Game\Effect\Particle.cpp" />
+    <ClCompile Include="SourceCode\Game\Effect\WaveImpact.cpp" />
+    <ClCompile Include="SourceCode\Framework\Input\Input.cpp" />
+    <ClCompile Include="SourceCode\Framework\Time\GameTime.cpp" />
+    <ClCompile Include="SourceCode\Game\Weapon\MissileManager.cpp" />
+    <ClCompile Include="SourceCode\Game\Weapon\FlareManager.cpp" />
+    <ClCompile Include="SourceCode\Game\Weapon\Missile.cpp" />
+    <ClCompile Include="SourceCode\Game\Weapon\Flare.cpp" />
+    <ClCompile Include="SourceCode\Game\Enemy\EnemyManager.cpp" />
+    <ClCompile Include="SourceCode\Game\Player\PlayerAuto.cpp" />
+    <ClCompile Include="SourceCode\Game\System\ScoreManager.cpp" />
+    <ClCompile Include="SourceCode\Game\HUD\DamageFlash.cpp" />
+    <ClCompile Include="SourceCode\Game\HUD\LockOnUI.cpp" />
+    <ClCompile Include="SourceCode\Game\HUD\WeaponUI.cpp" />
+    <ClCompile Include="SourceCode\Game\HUD\GameTimeUI.cpp" />
+    <ClCompile Include="SourceCode\Game\HUD\LoadingIcon.cpp" />
+    <ClCompile Include="SourceCode\Framework\UI\Image2D.cpp" />
+    <ClCompile Include="SourceCode\Game\HUD\ReticleUI.cpp" />
+    <ClCompile Include="SourceCode\Game\HUD\HitMarkUI.cpp" />
+    <ClCompile Include="SourceCode\Game\HUD\HealthBarUI.cpp" />
+    <ClCompile Include="SourceCode\Framework\UI\Number2D.cpp" />
+    <ClCompile Include="SourceCode\Game\System\WarningManager.cpp" />
+    <ClCompile Include="SourceCode\Game\Weapon\BulletManager.cpp" />
+    <ClCompile Include="SourceCode\Framework\Manager\ColliderManager.cpp" />
+    <ClCompile Include="SourceCode\Framework\Manager\SceneManager.cpp" />
+    <ClCompile Include="SourceCode\Framework\Graphics\Model.cpp" />
+    <ClCompile Include="SourceCode\Framework\Graphics\Renderer.cpp" />
+    <ClCompile Include="SourceCode\Framework\Graphics\Texture.cpp" />
+    <ClCompile Include="SourceCode\Framework\Math\Vector3.cpp" />
+    <ClCompile Include="SourceCode\Game\System\Camera.cpp" />
+    <ClCompile Include="SourceCode\Game\Enemy\Enemy.cpp" />
+    <ClCompile Include="SourceCode\Game\Player\PlayerManual.cpp" />
+    <ClCompile Include="SourceCode\Game\Player\Player.cpp" />
+    <ClCompile Include="SourceCode\Game\HUD\AutoModeUI.cpp" />
+    <ClCompile Include="SourceCode\Game\Pilot\AI\AISearch.cpp" />
+    <ClCompile Include="SourceCode\Game\Pilot\AI\AIEscape.cpp" />
+    <ClCompile Include="SourceCode\Game\Pilot\AI\AIDamage.cpp" />
+    <ClCompile Include="SourceCode\Game\Pilot\AI\AIChase.cpp" />
+    <ClCompile Include="SourceCode\Game\Pilot\AI\AIAttack.cpp" />
+    <ClCompile Include="SourceCode\Game\Pilot\PilotAI.cpp" />
+    <ClCompile Include="SourceCode\Game\Aircraft\FlightSystem.cpp" />
+    <ClCompile Include="SourceCode\Game\Pilot\Pilot.cpp" />
+    <ClCompile Include="SourceCode\Game\Pilot\PilotManual.cpp" />
+    <ClCompile Include="SourceCode\Framework\CoreClass\GameObject.cpp" />
+    <ClCompile Include="SourceCode\Game\Weapon\Bullet.cpp" />
+    <ClCompile Include="SourceCode\Game\Effect\Skybox.cpp" />
+    <ClCompile Include="SourceCode\Game\Effect\Wave.cpp" />
+    <ClCompile Include="SourceCode\main.cpp">
+      <SDLCheck Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">false</SDLCheck>
+      <SDLCheck Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</SDLCheck>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">false</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">false</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="SourceCode\Framework\Graphics\PostProcess\Bloom.cpp" />
+    <ClCompile Include="SourceCode\Framework\Graphics\PostProcess\MotionBlur.cpp" />
+    <ClCompile Include="SourceCode\Game\Scenes\GameScene.cpp" />
+    <ClCompile Include="SourceCode\Game\Scenes\ResultScene.cpp" />
+    <ClCompile Include="SourceCode\Game\Scenes\LoadingScene.cpp" />
+    <ClCompile Include="SourceCode\Framework\CoreClass\Scene.cpp" />
+    <ClCompile Include="SourceCode\Game\Scenes\TitleScene.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="SourceCode\Game\Player\LockOnSystem.h" />
+    <ClInclude Include="SourceCode\Game\Weapon\WeaponSystem.h" />
+    <ClInclude Include="SourceCode\Game\Scenes\SceneName.h" />
+    <ClInclude Include="SourceCode\Framework\UI\UIObject.h" />
+    <ClInclude Include="SourceCode\Game\Effect\FlareTrail.h" />
+    <ClInclude Include="SourceCode\Game\Effect\Explosion.h" />
+    <ClInclude Include="SourceCode\Game\Effect\Smoke.h" />
+    <ClInclude Include="SourceCode\Framework\Graphics\BillBoard.h" />
+    <ClInclude Include="SourceCode\Framework\Manager\EffectManager.h" />
+    <ClInclude Include="SourceCode\Framework\CoreClass\Effect.h" />
+    <ClInclude Include="SourceCode\Game\Aircraft\Aircraft.h" />
+    <ClInclude Include="SourceCode\Game\Weapon\Weapon.h" />
+    <ClInclude Include="SourceCode\Framework\CoreClass\PoolManager.h" />
+    <ClInclude Include="SourceCode\Game\Player\PlayerState.h" />
+    <ClInclude Include="SourceCode\Framework\Manager\GameObjectManager.h" />
+    <ClInclude Include="SourceCode\Framework\CoreClass\GameObjectLayer.h" />
+    <ClInclude Include="SourceCode\Framework\Collision\Collider.h" />
+    <ClInclude Include="SourceCode\Framework\CoreClass\Component.h" />
+    <ClInclude Include="SourceCode\Framework\CoreClass\StateMachine.h" />
+    <ClInclude Include="SourceCode\External\DirectXTex\DirectXTex.h" />
+    <ClInclude Include="SourceCode\Game\Effect\Particle.h" />
+    <ClInclude Include="SourceCode\Game\Effect\WaveImpact.h" />
+    <ClInclude Include="SourceCode\Framework\Math\Easing.h" />
+    <ClInclude Include="SourceCode\Framework\Input\Input.h" />
+    <ClInclude Include="SourceCode\Framework\Time\GameTime.h" />
+    <ClInclude Include="SourceCode\Game\Weapon\MissileManager.h" />
+    <ClInclude Include="SourceCode\Game\Weapon\FlareManager.h" />
+    <ClInclude Include="SourceCode\Game\Weapon\Missile.h" />
+    <ClInclude Include="SourceCode\Game\Weapon\Flare.h" />
+    <ClInclude Include="SourceCode\Game\Enemy\EnemyManager.h" />
+    <ClInclude Include="SourceCode\Game\Player\PlayerAuto.h" />
+    <ClInclude Include="SourceCode\Game\System\ScoreManager.h" />
+    <ClInclude Include="SourceCode\Game\HUD\DamageFlash.h" />
+    <ClInclude Include="SourceCode\Game\HUD\LockOnUI.h" />
+    <ClInclude Include="SourceCode\Game\HUD\WeaponUI.h" />
+    <ClInclude Include="SourceCode\Game\HUD\GameTimeUI.h" />
+    <ClInclude Include="SourceCode\Game\HUD\LoadingIcon.h" />
+    <ClInclude Include="SourceCode\Framework\UI\Image2D.h" />
+    <ClInclude Include="SourceCode\Game\HUD\ReticleUI.h" />
+    <ClInclude Include="SourceCode\Game\HUD\HitMarkUI.h" />
+    <ClInclude Include="SourceCode\Game\HUD\HealthBarUI.h" />
+    <ClInclude Include="SourceCode\Framework\UI\Number2D.h" />
+    <ClInclude Include="SourceCode\Game\System\WarningManager.h" />
+    <ClInclude Include="SourceCode\Game\Weapon\BulletManager.h" />
+    <ClInclude Include="SourceCode\Framework\Manager\ColliderManager.h" />
+    <ClInclude Include="SourceCode\Framework\CoreClass\Manager.h" />
+    <ClInclude Include="SourceCode\Framework\Manager\SceneManager.h" />
+    <ClInclude Include="SourceCode\Framework\Graphics\Model.h" />
+    <ClInclude Include="SourceCode\Framework\Graphics\Renderer.h" />
+    <ClInclude Include="SourceCode\Framework\CoreClass\State.h" />
+    <ClInclude Include="SourceCode\Framework\Graphics\Texture.h" />
+    <ClInclude Include="SourceCode\Framework\Math\Vector3.h" />
+    <ClInclude Include="SourceCode\Game\System\Camera.h" />
+    <ClInclude Include="SourceCode\Game\Enemy\Enemy.h" />
+    <ClInclude Include="SourceCode\Game\Player\PlayerManual.h" />
+    <ClInclude Include="SourceCode\Game\Player\Player.h" />
+    <ClInclude Include="SourceCode\Game\HUD\AutoModeUI.h" />
+    <ClInclude Include="SourceCode\Game\Pilot\AI\AIState.h" />
+    <ClInclude Include="SourceCode\Game\Pilot\AI\AISearch.h" />
+    <ClInclude Include="SourceCode\Game\Pilot\AI\AIEscape.h" />
+    <ClInclude Include="SourceCode\Game\Pilot\AI\AIDamage.h" />
+    <ClInclude Include="SourceCode\Game\Pilot\AI\AIChase.h" />
+    <ClInclude Include="SourceCode\Game\Pilot\AI\AIAttack.h" />
+    <ClInclude Include="SourceCode\Game\Pilot\PilotAI.h" />
+    <ClInclude Include="SourceCode\Game\Pilot\AIParam.h" />
+    <ClInclude Include="SourceCode\Game\Aircraft\FlightInput.h" />
+    <ClInclude Include="SourceCode\Game\Aircraft\FlightParam.h" />
+    <ClInclude Include="SourceCode\Game\Aircraft\FlightSystem.h" />
+    <ClInclude Include="SourceCode\Game\Pilot\Pilot.h" />
+    <ClInclude Include="SourceCode\Game\Pilot\PilotManual.h" />
+    <ClInclude Include="SourceCode\Framework\CoreClass\GameObject.h" />
+    <ClInclude Include="SourceCode\Game\Weapon\Bullet.h" />
+    <ClInclude Include="SourceCode\Game\Effect\Skybox.h" />
+    <ClInclude Include="SourceCode\Game\Effect\Wave.h" />
+    <ClInclude Include="SourceCode\main.h" />
+    <ClInclude Include="SourceCode\Framework\Graphics\PostProcess\Bloom.h" />
+    <ClInclude Include="SourceCode\Framework\Graphics\PostProcess\MotionBlur.h" />
+    <ClInclude Include="SourceCode\Framework\Graphics\PostProcess\PostProcess.h" />
+    <ClInclude Include="SourceCode\Game\Scenes\GameScene.h" />
+    <ClInclude Include="SourceCode\Game\Scenes\ResultScene.h" />
+    <ClInclude Include="SourceCode\Game\Scenes\LoadingScene.h" />
+    <ClInclude Include="SourceCode\Framework\CoreClass\Scene.h" />
+    <ClInclude Include="SourceCode\Game\Scenes\TitleScene.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="SourceCode\External\DirectXTex\DirectXTex.inl" />
+  </ItemGroup>
+  <ItemGroup>
+    <Library Include="SourceCode\External\DirectXTex\DirectXTex_Debug.lib">
+      <ExcludedFromBuild Condition="'$(Configuration)'=='Release'">true</ExcludedFromBuild>
+    </Library>
+    <Library Include="SourceCode\External\DirectXTex\DirectXTex_Release.lib">
+      <ExcludedFromBuild Condition="'$(Configuration)'=='Debug'">true</ExcludedFromBuild>
+    </Library>
+  </ItemGroup>
+  <ItemGroup>
+    <FxCompile Include="Shader\bulletInstancedPS.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Pixel</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">5.0</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Pixel</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">5.0</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.0</ShaderModel>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">shader\%(Filename).cso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">shader\%(Filename).cso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">shader\%(Filename).cso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|x64'">shader\%(Filename).cso</ObjectFileOutput>
+    </FxCompile>
+    <FxCompile Include="Shader\bulletInstancedVS.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Vertex</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">5.0</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Vertex</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">5.0</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Vertex</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Vertex</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.0</ShaderModel>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">shader\%(Filename).cso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">shader\%(Filename).cso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">shader\%(Filename).cso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|x64'">shader\%(Filename).cso</ObjectFileOutput>
+    </FxCompile>
+    <FxCompile Include="Shader\common.hlsl">
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">$(OutDir)%(Filename).cso</ObjectFileOutput>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.0</ShaderModel>
+    </FxCompile>
+    <FxCompile Include="Shader\motionBlurPS.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.0</ShaderModel>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">shader\%(Filename).cso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">shader\%(Filename).cso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">shader\%(Filename).cso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|x64'">shader\%(Filename).cso</ObjectFileOutput>
+      <EntryPointName Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">PSMain</EntryPointName>
+      <EntryPointName Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">PSMain</EntryPointName>
+      <EntryPointName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">PSMain</EntryPointName>
+      <EntryPointName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">PSMain</EntryPointName>
+    </FxCompile>
+    <FxCompile Include="Shader\unlitTexturePS.hlsl">
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.0</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">shader\%(Filename).cso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">shader\%(Filename).cso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">shader\%(Filename).cso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|x64'">shader\%(Filename).cso</ObjectFileOutput>
+    </FxCompile>
+    <FxCompile Include="Shader\unlitTextureVS.hlsl">
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.0</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Vertex</ShaderType>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">shader\%(Filename).cso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">shader\%(Filename).cso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">shader\%(Filename).cso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|x64'">shader\%(Filename).cso</ObjectFileOutput>
+    </FxCompile>
+    <FxCompile Include="Shader\bloomVS.hlsl">
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.0</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Vertex</ShaderType>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">shader\%(Filename).cso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">shader\%(Filename).cso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">shader\%(Filename).cso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|x64'">shader\%(Filename).cso</ObjectFileOutput>
+    </FxCompile>
+    <FxCompile Include="Shader\bloomBrightPS.hlsl">
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.0</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">shader\%(Filename).cso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">shader\%(Filename).cso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">shader\%(Filename).cso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|x64'">shader\%(Filename).cso</ObjectFileOutput>
+    </FxCompile>
+    <FxCompile Include="Shader\bloomBlurPS.hlsl">
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.0</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">shader\%(Filename).cso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">shader\%(Filename).cso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">shader\%(Filename).cso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|x64'">shader\%(Filename).cso</ObjectFileOutput>
+    </FxCompile>
+    <FxCompile Include="Shader\bloomCompositePS.hlsl">
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.0</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">shader\%(Filename).cso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">shader\%(Filename).cso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">shader\%(Filename).cso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|x64'">shader\%(Filename).cso</ObjectFileOutput>
+    </FxCompile>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

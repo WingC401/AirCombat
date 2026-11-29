@@ -1,0 +1,647 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="ソース ファイル">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="ヘッダー ファイル">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="リソース ファイル">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Shader">
+      <UniqueIdentifier>{c97aaabc-492f-4923-8fd9-9439872be42c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\Framework">
+      <UniqueIdentifier>{56592790-8583-5e53-9e57-54789f52eef0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\Framework\Collision">
+      <UniqueIdentifier>{95d19d25-46ba-581f-965f-1ca6b047331c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\Framework\CoreClass">
+      <UniqueIdentifier>{09f2ae8d-53e4-5c0f-9208-ff28994369a0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\Framework\Graphics">
+      <UniqueIdentifier>{40329283-bd9e-5ac4-9d9c-89637c16cfd7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\Framework\Graphics\PostProcess">
+      <UniqueIdentifier>{5ef436f6-33ae-5b9a-a39b-8c6061515ac6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\Framework\Input">
+      <UniqueIdentifier>{5c49ab62-978a-5849-9520-fe7c5efb9792}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\Framework\Manager">
+      <UniqueIdentifier>{770b7562-27be-59bb-aabb-36a4b180fce4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\Framework\Math">
+      <UniqueIdentifier>{fa2c1690-28ac-5ded-80ed-8b19660ed550}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\Framework\Time">
+      <UniqueIdentifier>{146515d9-dae9-5e1c-a310-4e9eabe4512d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\Framework\UI">
+      <UniqueIdentifier>{8b2c7c5b-efd7-5762-89eb-3d712af23b91}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\Game">
+      <UniqueIdentifier>{a35ce764-8c3a-5670-a987-fbd90a34581f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\Game\Effect">
+      <UniqueIdentifier>{72832c43-a2e5-57a4-bfcb-c29839d9480c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\Game\Enemy">
+      <UniqueIdentifier>{bfa2c280-d315-54e1-bd10-2695ba63f075}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\Game\HUD">
+      <UniqueIdentifier>{77d93cc7-01c7-5a08-8288-ed57d4d5b4ab}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\Game\Player">
+      <UniqueIdentifier>{25c61d2c-c59f-5c6f-8c77-4c475f0cb478}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\Game\Scenes">
+      <UniqueIdentifier>{53a68697-a3da-5f94-b4ec-922dfbc272b0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\Game\System">
+      <UniqueIdentifier>{81108512-1062-5bff-836c-dddb30b3720c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\Game\Weapon">
+      <UniqueIdentifier>{30c940bf-7f66-527c-8eee-7863e78f308c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\External">
+      <UniqueIdentifier>{8c2e80b0-be20-5d71-bf3f-d0ea8a0c8949}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\External\DirectXTex">
+      <UniqueIdentifier>{0185d6c1-c747-5d4f-a366-ede6590de226}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\Framework">
+      <UniqueIdentifier>{8d70db7d-39a1-5546-9ce9-224c371f45dc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\Framework\Collision">
+      <UniqueIdentifier>{df1110d7-2521-56cb-8f72-2be7ae332373}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\Framework\CoreClass">
+      <UniqueIdentifier>{d2087680-36b1-5545-b4b4-2c47f4e739e8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\Framework\Graphics">
+      <UniqueIdentifier>{48769416-3ec4-5108-98c8-87b07f3837f2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\Framework\Graphics\PostProcess">
+      <UniqueIdentifier>{1f226c9b-080d-55bf-a7b8-73e137c6a23b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\Framework\Input">
+      <UniqueIdentifier>{d5ff4704-97cb-5cfd-8122-d5f6dae46617}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\Framework\Manager">
+      <UniqueIdentifier>{d5dc7d99-68e2-5892-863e-0b0a58e8ddbf}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\Framework\Math">
+      <UniqueIdentifier>{3cd8aa75-b231-5026-a03b-7ed9a52d8927}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\Framework\Time">
+      <UniqueIdentifier>{fa20d772-d09d-5758-91d9-45b90de3156d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\Framework\UI">
+      <UniqueIdentifier>{f5fe1dfb-dd4a-5417-8a8e-e8c9db42bc6b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\Game">
+      <UniqueIdentifier>{07fa213a-3a71-5e3e-bc34-515679309532}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\Game\Effect">
+      <UniqueIdentifier>{b139abe6-83bb-57f2-bf42-38e4b8fecbee}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\Game\Enemy">
+      <UniqueIdentifier>{1f18dd61-a93a-5a92-8cf8-44924d9393bf}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\Game\HUD">
+      <UniqueIdentifier>{b8fadf50-78d0-5660-9ee3-6acd7fad594a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\Game\Player">
+      <UniqueIdentifier>{103b2da9-9f84-5ef7-b5db-d88ff9451aa2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\Game\Scenes">
+      <UniqueIdentifier>{e841198e-617d-5510-9f4e-4cafcae53d59}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\Game\System">
+      <UniqueIdentifier>{7f482547-34c5-5e3e-a6d4-0bd1d321a45b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\Game\Weapon">
+      <UniqueIdentifier>{c992fb68-47b7-577a-bbd9-ff9128603cdb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\Game\Aircraft">
+      <UniqueIdentifier>{394a8bc2-bfb5-5349-ae0b-c1507278a675}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\Game\Pilot">
+      <UniqueIdentifier>{8e38bf31-a4d8-4cc1-9b84-087d2ab4a188}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\Game\Pilot">
+      <UniqueIdentifier>{fc6ae5e7-4d4d-464b-9f07-3fef05872bbf}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\Game\Aircraft">
+      <UniqueIdentifier>{65f4b5af-4e7d-5d61-b2c8-deebe59b3021}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\Game\Pilot\AI">
+      <UniqueIdentifier>{bc0fa7ed-bd89-4ad6-985b-7d2e6553f4c3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\Game\Pilot\AI">
+      <UniqueIdentifier>{12b59cbf-f0d1-4b45-b37d-db48f9dc6b0a}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <FxCompile Include="Shader\common.hlsl">
+      <Filter>Shader</Filter>
+    </FxCompile>
+    <FxCompile Include="Shader\unlitTexturePS.hlsl">
+      <Filter>Shader</Filter>
+    </FxCompile>
+    <FxCompile Include="Shader\unlitTextureVS.hlsl">
+      <Filter>Shader</Filter>
+    </FxCompile>
+    <FxCompile Include="Shader\bloomVS.hlsl">
+      <Filter>Shader</Filter>
+    </FxCompile>
+    <FxCompile Include="Shader\bloomBrightPS.hlsl">
+      <Filter>Shader</Filter>
+    </FxCompile>
+    <FxCompile Include="Shader\bloomBlurPS.hlsl">
+      <Filter>Shader</Filter>
+    </FxCompile>
+    <FxCompile Include="Shader\bloomCompositePS.hlsl">
+      <Filter>Shader</Filter>
+    </FxCompile>
+    <FxCompile Include="Shader\bulletInstancedVS.hlsl">
+      <Filter>Shader</Filter>
+    </FxCompile>
+    <FxCompile Include="Shader\bulletInstancedPS.hlsl">
+      <Filter>Shader</Filter>
+    </FxCompile>
+    <FxCompile Include="Shader\motionBlurPS.hlsl">
+      <Filter>Shader</Filter>
+    </FxCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="SourceCode\Game\Player\LockOnSystem.cpp">
+      <Filter>ソース ファイル\Game\Player</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\Game\Weapon\WeaponSystem.cpp">
+      <Filter>ソース ファイル\Game\Weapon</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\Framework\UI\UIObject.cpp">
+      <Filter>ソース ファイル\Framework\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\Game\Effect\FlareTrail.cpp">
+      <Filter>ソース ファイル\Game\Effect</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\Game\Effect\Explosion.cpp">
+      <Filter>ソース ファイル\Game\Effect</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\Game\Effect\Smoke.cpp">
+      <Filter>ソース ファイル\Game\Effect</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\Framework\Graphics\BillBoard.cpp">
+      <Filter>ソース ファイル\Framework\Graphics</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\Framework\Manager\EffectManager.cpp">
+      <Filter>ソース ファイル\Framework\Manager</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\Game\Aircraft\FlightSystem.cpp">
+      <Filter>ソース ファイル\Game\Aircraft</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\Game\Pilot\Pilot.cpp">
+      <Filter>ソース ファイル\Game\Pilot</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\Game\Pilot\PilotManual.cpp">
+      <Filter>ソース ファイル\Game\Pilot</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\Game\Aircraft\Aircraft.cpp">
+      <Filter>ソース ファイル\Game\Aircraft</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\Framework\Manager\GameObjectManager.cpp">
+      <Filter>ソース ファイル\Framework\Manager</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\main.cpp">
+      <Filter>ソース ファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\Framework\Collision\Collider.cpp">
+      <Filter>ソース ファイル\Framework\Collision</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\Framework\CoreClass\GameObject.cpp">
+      <Filter>ソース ファイル\Framework\CoreClass</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\Framework\CoreClass\Scene.cpp">
+      <Filter>ソース ファイル\Framework\CoreClass</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\Framework\CoreClass\StateMachine.cpp">
+      <Filter>ソース ファイル\Framework\CoreClass</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\Framework\Graphics\Model.cpp">
+      <Filter>ソース ファイル\Framework\Graphics</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\Framework\Graphics\Renderer.cpp">
+      <Filter>ソース ファイル\Framework\Graphics</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\Framework\Graphics\Texture.cpp">
+      <Filter>ソース ファイル\Framework\Graphics</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\Framework\Graphics\PostProcess\Bloom.cpp">
+      <Filter>ソース ファイル\Framework\Graphics\PostProcess</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\Framework\Graphics\PostProcess\MotionBlur.cpp">
+      <Filter>ソース ファイル\Framework\Graphics\PostProcess</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\Framework\Input\Input.cpp">
+      <Filter>ソース ファイル\Framework\Input</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\Framework\Manager\ColliderManager.cpp">
+      <Filter>ソース ファイル\Framework\Manager</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\Framework\Manager\SceneManager.cpp">
+      <Filter>ソース ファイル\Framework\Manager</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\Framework\Math\Vector3.cpp">
+      <Filter>ソース ファイル\Framework\Math</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\Framework\Time\GameTime.cpp">
+      <Filter>ソース ファイル\Framework\Time</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\Framework\UI\Image2D.cpp">
+      <Filter>ソース ファイル\Framework\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\Framework\UI\Number2D.cpp">
+      <Filter>ソース ファイル\Framework\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\Game\Effect\Particle.cpp">
+      <Filter>ソース ファイル\Game\Effect</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\Game\Effect\Skybox.cpp">
+      <Filter>ソース ファイル\Game\Effect</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\Game\Effect\Wave.cpp">
+      <Filter>ソース ファイル\Game\Effect</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\Game\Effect\WaveImpact.cpp">
+      <Filter>ソース ファイル\Game\Effect</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\Game\Enemy\Enemy.cpp">
+      <Filter>ソース ファイル\Game\Enemy</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\Game\Enemy\EnemyManager.cpp">
+      <Filter>ソース ファイル\Game\Enemy</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\Game\HUD\DamageFlash.cpp">
+      <Filter>ソース ファイル\Game\HUD</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\Game\HUD\GameTimeUI.cpp">
+      <Filter>ソース ファイル\Game\HUD</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\Game\HUD\HealthBarUI.cpp">
+      <Filter>ソース ファイル\Game\HUD</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\Game\HUD\HitMarkUI.cpp">
+      <Filter>ソース ファイル\Game\HUD</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\Game\HUD\LoadingIcon.cpp">
+      <Filter>ソース ファイル\Game\HUD</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\Game\HUD\LockOnUI.cpp">
+      <Filter>ソース ファイル\Game\HUD</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\Game\HUD\ReticleUI.cpp">
+      <Filter>ソース ファイル\Game\HUD</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\Game\HUD\WeaponUI.cpp">
+      <Filter>ソース ファイル\Game\HUD</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\Game\Pilot\PilotAI.cpp">
+      <Filter>ソース ファイル\Game\Pilot</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\Game\Pilot\AI\AIAttack.cpp">
+      <Filter>ソース ファイル\Game\Pilot\AI</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\Game\Pilot\AI\AIChase.cpp">
+      <Filter>ソース ファイル\Game\Pilot\AI</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\Game\Pilot\AI\AIDamage.cpp">
+      <Filter>ソース ファイル\Game\Pilot\AI</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\Game\Pilot\AI\AIEscape.cpp">
+      <Filter>ソース ファイル\Game\Pilot\AI</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\Game\Pilot\AI\AISearch.cpp">
+      <Filter>ソース ファイル\Game\Pilot\AI</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\Game\HUD\AutoModeUI.cpp">
+      <Filter>ソース ファイル\Game\HUD</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\Game\Player\Player.cpp">
+      <Filter>ソース ファイル\Game\Player</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\Game\Player\PlayerAuto.cpp">
+      <Filter>ソース ファイル\Game\Player</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\Game\Player\PlayerManual.cpp">
+      <Filter>ソース ファイル\Game\Player</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\Game\Scenes\GameScene.cpp">
+      <Filter>ソース ファイル\Game\Scenes</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\Game\Scenes\LoadingScene.cpp">
+      <Filter>ソース ファイル\Game\Scenes</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\Game\Scenes\ResultScene.cpp">
+      <Filter>ソース ファイル\Game\Scenes</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\Game\Scenes\TitleScene.cpp">
+      <Filter>ソース ファイル\Game\Scenes</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\Game\System\Camera.cpp">
+      <Filter>ソース ファイル\Game\System</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\Game\System\ScoreManager.cpp">
+      <Filter>ソース ファイル\Game\System</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\Game\System\WarningManager.cpp">
+      <Filter>ソース ファイル\Game\System</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\Game\Weapon\Bullet.cpp">
+      <Filter>ソース ファイル\Game\Weapon</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\Game\Weapon\BulletManager.cpp">
+      <Filter>ソース ファイル\Game\Weapon</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\Game\Weapon\Flare.cpp">
+      <Filter>ソース ファイル\Game\Weapon</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\Game\Weapon\FlareManager.cpp">
+      <Filter>ソース ファイル\Game\Weapon</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\Game\Weapon\Missile.cpp">
+      <Filter>ソース ファイル\Game\Weapon</Filter>
+    </ClCompile>
+    <ClCompile Include="SourceCode\Game\Weapon\MissileManager.cpp">
+      <Filter>ソース ファイル\Game\Weapon</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="SourceCode\Game\Player\LockOnSystem.h">
+      <Filter>ヘッダー ファイル\Game\Player</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Game\Weapon\WeaponSystem.h">
+      <Filter>ヘッダー ファイル\Game\Weapon</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Game\Scenes\SceneName.h">
+      <Filter>ヘッダー ファイル\Game\Scenes</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Framework\UI\UIObject.h">
+      <Filter>ヘッダー ファイル\Framework\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Game\Effect\FlareTrail.h">
+      <Filter>ヘッダー ファイル\Game\Effect</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Game\Effect\Explosion.h">
+      <Filter>ヘッダー ファイル\Game\Effect</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Game\Effect\Smoke.h">
+      <Filter>ヘッダー ファイル\Game\Effect</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Framework\Graphics\BillBoard.h">
+      <Filter>ヘッダー ファイル\Framework\Graphics</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Framework\Manager\EffectManager.h">
+      <Filter>ヘッダー ファイル\Framework\Manager</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Framework\CoreClass\Effect.h">
+      <Filter>ヘッダー ファイル\Framework\CoreClass</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Game\Aircraft\FlightInput.h">
+      <Filter>ヘッダー ファイル\Game\Aircraft</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Game\Aircraft\FlightParam.h">
+      <Filter>ヘッダー ファイル\Game\Aircraft</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Game\Aircraft\FlightSystem.h">
+      <Filter>ヘッダー ファイル\Game\Aircraft</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Game\Pilot\Pilot.h">
+      <Filter>ヘッダー ファイル\Game\Pilot</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Game\Pilot\PilotManual.h">
+      <Filter>ヘッダー ファイル\Game\Pilot</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Game\Aircraft\Aircraft.h">
+      <Filter>ヘッダー ファイル\Game\Aircraft</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Game\Weapon\Weapon.h">
+      <Filter>ヘッダー ファイル\Game\Weapon</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Framework\CoreClass\PoolManager.h">
+      <Filter>ヘッダー ファイル\Framework\CoreClass</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Game\Player\PlayerState.h">
+      <Filter>ヘッダー ファイル\Game\Player</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Framework\Manager\GameObjectManager.h">
+      <Filter>ヘッダー ファイル\Framework\Manager</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Framework\CoreClass\GameObjectLayer.h">
+      <Filter>ヘッダー ファイル\Framework\CoreClass</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\main.h">
+      <Filter>ヘッダー ファイル</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\External\DirectXTex\DirectXTex.h">
+      <Filter>ヘッダー ファイル\External\DirectXTex</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Framework\Collision\Collider.h">
+      <Filter>ヘッダー ファイル\Framework\Collision</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Framework\CoreClass\Component.h">
+      <Filter>ヘッダー ファイル\Framework\CoreClass</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Framework\CoreClass\GameObject.h">
+      <Filter>ヘッダー ファイル\Framework\CoreClass</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Framework\CoreClass\Manager.h">
+      <Filter>ヘッダー ファイル\Framework\CoreClass</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Framework\CoreClass\Scene.h">
+      <Filter>ヘッダー ファイル\Framework\CoreClass</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Framework\CoreClass\State.h">
+      <Filter>ヘッダー ファイル\Framework\CoreClass</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Framework\CoreClass\StateMachine.h">
+      <Filter>ヘッダー ファイル\Framework\CoreClass</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Framework\Graphics\Model.h">
+      <Filter>ヘッダー ファイル\Framework\Graphics</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Framework\Graphics\Renderer.h">
+      <Filter>ヘッダー ファイル\Framework\Graphics</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Framework\Graphics\Texture.h">
+      <Filter>ヘッダー ファイル\Framework\Graphics</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Framework\Graphics\PostProcess\Bloom.h">
+      <Filter>ヘッダー ファイル\Framework\Graphics\PostProcess</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Framework\Graphics\PostProcess\MotionBlur.h">
+      <Filter>ヘッダー ファイル\Framework\Graphics\PostProcess</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Framework\Graphics\PostProcess\PostProcess.h">
+      <Filter>ヘッダー ファイル\Framework\Graphics\PostProcess</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Framework\Input\Input.h">
+      <Filter>ヘッダー ファイル\Framework\Input</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Framework\Manager\ColliderManager.h">
+      <Filter>ヘッダー ファイル\Framework\Manager</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Framework\Manager\SceneManager.h">
+      <Filter>ヘッダー ファイル\Framework\Manager</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Framework\Math\Easing.h">
+      <Filter>ヘッダー ファイル\Framework\Math</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Framework\Math\Vector3.h">
+      <Filter>ヘッダー ファイル\Framework\Math</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Framework\Time\GameTime.h">
+      <Filter>ヘッダー ファイル\Framework\Time</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Framework\UI\Image2D.h">
+      <Filter>ヘッダー ファイル\Framework\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Framework\UI\Number2D.h">
+      <Filter>ヘッダー ファイル\Framework\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Game\Effect\Particle.h">
+      <Filter>ヘッダー ファイル\Game\Effect</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Game\Effect\Skybox.h">
+      <Filter>ヘッダー ファイル\Game\Effect</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Game\Effect\Wave.h">
+      <Filter>ヘッダー ファイル\Game\Effect</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Game\Effect\WaveImpact.h">
+      <Filter>ヘッダー ファイル\Game\Effect</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Game\Enemy\Enemy.h">
+      <Filter>ヘッダー ファイル\Game\Enemy</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Game\Enemy\EnemyManager.h">
+      <Filter>ヘッダー ファイル\Game\Enemy</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Game\HUD\DamageFlash.h">
+      <Filter>ヘッダー ファイル\Game\HUD</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Game\HUD\GameTimeUI.h">
+      <Filter>ヘッダー ファイル\Game\HUD</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Game\HUD\HealthBarUI.h">
+      <Filter>ヘッダー ファイル\Game\HUD</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Game\HUD\HitMarkUI.h">
+      <Filter>ヘッダー ファイル\Game\HUD</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Game\HUD\LoadingIcon.h">
+      <Filter>ヘッダー ファイル\Game\HUD</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Game\HUD\LockOnUI.h">
+      <Filter>ヘッダー ファイル\Game\HUD</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Game\HUD\ReticleUI.h">
+      <Filter>ヘッダー ファイル\Game\HUD</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Game\HUD\WeaponUI.h">
+      <Filter>ヘッダー ファイル\Game\HUD</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Game\Pilot\AIParam.h">
+      <Filter>ヘッダー ファイル\Game\Pilot</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Game\Pilot\PilotAI.h">
+      <Filter>ヘッダー ファイル\Game\Pilot</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Game\Pilot\AI\AIAttack.h">
+      <Filter>ヘッダー ファイル\Game\Pilot\AI</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Game\Pilot\AI\AIChase.h">
+      <Filter>ヘッダー ファイル\Game\Pilot\AI</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Game\Pilot\AI\AIDamage.h">
+      <Filter>ヘッダー ファイル\Game\Pilot\AI</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Game\Pilot\AI\AIEscape.h">
+      <Filter>ヘッダー ファイル\Game\Pilot\AI</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Game\Pilot\AI\AISearch.h">
+      <Filter>ヘッダー ファイル\Game\Pilot\AI</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Game\Pilot\AI\AIState.h">
+      <Filter>ヘッダー ファイル\Game\Pilot\AI</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Game\HUD\AutoModeUI.h">
+      <Filter>ヘッダー ファイル\Game\HUD</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Game\Player\Player.h">
+      <Filter>ヘッダー ファイル\Game\Player</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Game\Player\PlayerAuto.h">
+      <Filter>ヘッダー ファイル\Game\Player</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Game\Player\PlayerManual.h">
+      <Filter>ヘッダー ファイル\Game\Player</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Game\Scenes\GameScene.h">
+      <Filter>ヘッダー ファイル\Game\Scenes</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Game\Scenes\LoadingScene.h">
+      <Filter>ヘッダー ファイル\Game\Scenes</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Game\Scenes\ResultScene.h">
+      <Filter>ヘッダー ファイル\Game\Scenes</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Game\Scenes\TitleScene.h">
+      <Filter>ヘッダー ファイル\Game\Scenes</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Game\System\Camera.h">
+      <Filter>ヘッダー ファイル\Game\System</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Game\System\ScoreManager.h">
+      <Filter>ヘッダー ファイル\Game\System</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Game\System\WarningManager.h">
+      <Filter>ヘッダー ファイル\Game\System</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Game\Weapon\Bullet.h">
+      <Filter>ヘッダー ファイル\Game\Weapon</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Game\Weapon\BulletManager.h">
+      <Filter>ヘッダー ファイル\Game\Weapon</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Game\Weapon\Flare.h">
+      <Filter>ヘッダー ファイル\Game\Weapon</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Game\Weapon\FlareManager.h">
+      <Filter>ヘッダー ファイル\Game\Weapon</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Game\Weapon\Missile.h">
+      <Filter>ヘッダー ファイル\Game\Weapon</Filter>
+    </ClInclude>
+    <ClInclude Include="SourceCode\Game\Weapon\MissileManager.h">
+      <Filter>ヘッダー ファイル\Game\Weapon</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="SourceCode\External\DirectXTex\DirectXTex.inl">
+      <Filter>ヘッダー ファイル\External\DirectXTex</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Library Include="SourceCode\External\DirectXTex\DirectXTex_Debug.lib" />
+    <Library Include="SourceCode\External\DirectXTex\DirectXTex_Release.lib" />
+  </ItemGroup>
+</Project>
